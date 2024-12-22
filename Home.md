@@ -73,8 +73,7 @@ SYSTEM REQUIREMENTS / NOTES
  
  
 DESIGN DOCUMENT 
-[Check our design document for more information]
-[document](file:///C:/Users/msi/Downloads/Design_Document%20(2).pdf)
+[[Check our design document for more information]](file:///C:/Users/msi/Downloads/Design_Document%20(2).pdf)
 
 
 
