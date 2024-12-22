@@ -72,8 +72,8 @@ SYSTEM REQUIREMENTS / NOTES
  Use .exe file to install the app with only two clicks.
  
  
-DESIGN DOCUMENT 
-[[Check our design document for more information]](file:///C:/Users/msi/Downloads/Design_Document%20(2).pdf)
+DESIGN DOCUMENT [Check our desing document for more informations](C:/Users/msi/Downloads/Design_Document%20(2).pdf)
+
 
 
 
