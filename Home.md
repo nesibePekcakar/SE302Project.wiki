@@ -71,7 +71,8 @@
 
  Use .exe file to install the app with only two clicks.
  Clone the git repository.
- git clone https://github.com/nesibePekcakar/SE302Project.git
+
+` git clone https://github.com/nesibePekcakar/SE302Project.git`
 
  
 #  
