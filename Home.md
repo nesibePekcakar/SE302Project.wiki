@@ -52,7 +52,7 @@
 
 
 
-### # SYSTEM REQUIREMENTS / NOTES
+ # SYSTEM REQUIREMENTS / NOTES
 
 
  -Project is built in Intellij using Maven.
@@ -67,7 +67,7 @@
 
  
 
- INSTALLATION
+ ### INSTALLATION
 
  Use .exe file to install the app with only two clicks.
  
