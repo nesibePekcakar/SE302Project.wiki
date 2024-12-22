@@ -67,9 +67,10 @@
 
  
 
- ### INSTALLATION
+ ### INSTALLATION/ RELEASE
 
  Use .exe file to install the app with only two clicks.
+
  
 #  
 # DESIGN DOCUMENT 
