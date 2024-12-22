@@ -71,9 +71,10 @@
 
  Use .exe file to install the app with only two clicks.
  
- 
-DESIGN DOCUMENT 
-[Check our desing document for more informations]
+#  
+# DESIGN DOCUMENT 
+[Check our design document for more information](https://github.com/nesibePekcakar/SE302Project/blob/main/Design_Document%20(2).pdf)
+
 
 
 
