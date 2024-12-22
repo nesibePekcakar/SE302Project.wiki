@@ -12,7 +12,7 @@
 
  ![image](https://github.com/user-attachments/assets/c8b4e103-2174-48fa-9e39-ccd782c87991)
 
-FEATURES
+## FEATURES
 
 1. Classroom Selection
 
@@ -52,7 +52,7 @@ FEATURES
 
 
 
-SYSTEM REQUIREMENTS / NOTES
+### # SYSTEM REQUIREMENTS / NOTES
 
 
  -Project is built in Intellij using Maven.
@@ -72,7 +72,8 @@ SYSTEM REQUIREMENTS / NOTES
  Use .exe file to install the app with only two clicks.
  
  
-DESIGN DOCUMENT [Check our desing document for more informations](C:/Users/msi/Downloads/Design_Document%20(2).pdf)
+DESIGN DOCUMENT 
+[Check our desing document for more informations]
 
 
 
